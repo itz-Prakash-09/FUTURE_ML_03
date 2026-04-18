@@ -21,7 +21,7 @@ To build a machine learning–based system that automatically analyzes resumes, 
 ## 📁 Dataset
 
 Resume Dataset (Kaggle)
-
+Link :https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset
 The dataset contains:
 
 * Resume text (unstructured data)
